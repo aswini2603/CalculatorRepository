@@ -8,7 +8,7 @@ public class Calculator {
 	       System.out.println("Enter the numbers:");
 	       num1 = sc.nextDouble();
 	       num2 = sc.nextDouble();
-	       System.out.println("Enter the operator (+,-,*,/):");
+	       System.out.println("Enter the operator (+,-,*):");
 	       char op = sc.next().charAt(0);
 	       double result = 0;
 	       switch (op) {
@@ -30,6 +30,7 @@ public class Calculator {
 	       }
 	       System.out.println("The final result:");
 	       System.out.println(num1 + " " + op + " " + num2 + " = " + result);
+	       System.out.println("code execution completed");
 	   }
 
 }
